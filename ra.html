@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AK Digital Institute | Premium Learning 2026</title>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        /* Modern Design Variables */
+        :root {
+            --primary: #6C63FF;
+            --secondary: #FF6584;
+            --gradient: linear-gradient(135deg, #6C63FF, #FF6584);
+            --dark: #2D3436;
+            --glass: rgba(255, 255, 255, 0.9);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        
+        body { background: #f0f2f5; color: var(--dark); overflow-x: hidden; }
+
+        /* Hero Section - Colorful & Animated */
+        .hero {
+            background: var(--gradient);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+            color: white; padding: 100px 20px; text-align: center;
+            border-bottom-left-radius: 80px; border-bottom-right-radius: 80px;
+            box-shadow: 0 10px 30px rgba(108, 99, 255, 0.3);
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero img {
+            width: 140px; height: 140px; border-radius: 50%;
+            border: 5px solid white; margin-bottom: 20px;
+            object-fit: cover; box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .hero h1 { font-size: 3rem; font-weight: 700; text-shadow: 2px 2px 4px rgba(0,0,0,0.2); }
+
+        /* Container Layout */
+        .container { width: 95%; max-width: 1200px; margin: -50px auto 0; padding: 20px; }
+
+        /* Glassmorphism Cards */
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            padding: 30px; border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            margin-bottom: 30px; border: 1px solid rgba(255,255,255,0.5);
+            transition: 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+
+        h2 { color: var(--primary); margin-bottom: 20px; text-align: center; font-size: 2rem; }
+
+        /* Colorful Inputs */
+        input, select, textarea {
+            width: 100%; padding: 15px; margin: 12px 0;
+            border: 2px solid #eee; border-radius: 12px;
+            font-size: 16px; outline: none; transition: 0.3s;
+        }
+        input:focus { border-color: var(--primary); box-shadow: 0 0 10px rgba(108, 99, 255, 0.1); }
+
+        /* Colorful Buttons */
+        .btn {
+            background: var(--gradient); color: white; border: none;
+            padding: 15px 30px; border-radius: 12px; cursor: pointer;
+            font-weight: 600; width: 100%; font-size: 1.1rem;
+            box-shadow: 0 5px 15px rgba(255, 101, 132, 0.4); transition: 0.3s;
+        }
+        .btn:hover { letter-spacing: 1px; box-shadow: 0 8px 20px rgba(255, 101, 132, 0.6); }
+
+        /* Teacher Grid */
+        .teacher-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .t-card {
+            background: white; padding: 20px; border-radius: 20px;
+            text-align: center; border-bottom: 5px solid var(--primary);
+        }
+        .t-card img { width: 100%; height: 200px; border-radius: 15px; object-fit: cover; margin-bottom: 15px; }
+
+        /* Admin Panels */
+        #adminDashboard { display: none; background: #f0fff4; border: 2px solid #48bb78; }
+        .admin-controls { display: flex; gap: 10px; flex-wrap: wrap; }
+
+        /* Bottom Notice - 2026 Style */
+        .notice-board {
+            position: fixed; bottom: 15px; left: 50%; transform: translateX(-50%);
+            width: 90%; max-width: 800px; background: rgba(45, 52, 54, 0.9);
+            color: white; padding: 15px; border-radius: 50px;
+            text-align: center; font-weight: 500; z-index: 1000;
+            backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .footer { text-align: center; padding: 50px 20px; color: #777; font-size: 0.9rem; }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .container { margin-top: -30px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="hero">
+    <!-- लोगो: सुनिश्चित करें कि logo.jpeg इसी फोल्डर में है -->
+    <img src="logo.jpeg" onerror="this.src='https://via.placeholder.com'" alt="AK Logo">
+    <h1>AK Digital Institute</h1>
+    <p>🚀 सत्र 2026-27 | डिजिटल क्रांति, अब आपकी शिक्षा में</p>
+</header>
+
+<div class="container">
+    
+    <!-- रजिस्ट्रेशन फॉर्म -->
+    <div class="card">
+        <h2>✨ Admission Form 2026</h2>
+        <form action="https://formspree.io" method="POST">
+            <input type="text" name="name" placeholder="विद्यार्थी का नाम" required>
+            <input type="tel" name="phone" placeholder="मोबाइल नंबर" required>
+            <select name="class">
+                <option value="" disabled selected>कक्षा चुनें</option>
+                <option value="9">Class 9th</option>
+                <option value="10">Class 10th</option>
+                <option value="11">Class 11th</option>
+                <option value="12">Class 12th</option>
+            </select>
+            <textarea name="message" rows="3" placeholder="आपकी रुचि (जैसे: Maths, Physics...)"></textarea>
+            <button type="submit" class="btn">सबमिट करें और सीट बुक करें</button>
+        </form>
+    </div>
+
+    <!-- टीचर्स सेक्शन -->
+    <div class="card">
+        <h2>👨‍🏫 हमारे विशेषज्ञ</h2>
+        <div class="teacher-grid">
+            <div class="t-card">
+                <img src="https://via.placeholder.com" alt="Ashu Sir">
+                <h3>आशु सर</h3>
+                <p style="color:var(--primary); font-weight:600;">Physics & Mathematics</p>
+            </div>
+            <!-- और टीचर्स यहाँ जोड़ें -->
+        </div>
+    </div>
+
+    <!-- एडमिन एक्सेस -->
+    <div class="card" id="adminAuth">
+        <h2>🔒 Admin Login</h2>
+        <input type="password" id="adminPass" placeholder="Secret Access Code">
+        <button class="btn" onclick="checkAdmin()" style="background: var(--dark);">Dashboard खोलें</button>
+    </div>
+
+    <!-- एडमिन डैशबोर्ड (Hidden) -->
+    <div class="card" id="adminDashboard">
+        <h2>🛠 Master Control (2026)</h2>
+        <p style="margin-bottom:15px;">Welcome back, Ashu Sir!</p>
+        <div class="admin-controls">
+            <input type="text" id="newNotice" placeholder="नया नोटिस यहाँ लिखें...">
+            <button class="btn" onclick="updateNotice()" style="background:#48bb78; margin-bottom:10px;">नोटिस बदलें</button>
+            <button class="btn" onclick="location.reload()" style="background:#a0aec0;">Logout</button>
+        </div>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <p>📍 गुरुसंडी भतौली रोड, मिर्जापुर | 📞 7753063546</p>
+    <p style="margin-top:10px;">© 2026 AK Digital Institute. Powered by Digital Excellence.</p>
+</footer>
+
+<div class="notice-board" id="liveNotice">
+    🔔 <strong>ताज़ा खबर:</strong> 1 अप्रैल से 2026 के नए बैच शुरू हो रहे हैं!
+</div>
+
+<script>
+    // एडमिन लॉगिन
+    function checkAdmin() {
+        const pass = document.getElementById('adminPass').value;
+        if(pass === "AK2026") {
+            document.getElementById('adminDashboard').style.display = "block";
+            document.getElementById('adminAuth').style.display = "none";
+            alert("लॉगिन सफल! स्वागत है सर।");
+        } else {
+            alert("गलत पासवर्ड! कृपया सही कोड डालें।");
+        }
+    }
+
+    // नोटिस बोर्ड अपडेट
+    function updateNotice() {
+        const text = document.getElementById('newNotice').value;
+        if(text !== "") {
+            document.getElementById('liveNotice').innerHTML = "🔔 <strong>अपडेट:</strong> " + text;
+            alert("नोटिस बोर्ड अपडेट हो गया!");
+        }
+    }
+</script>
+
+</body>
+</html>
